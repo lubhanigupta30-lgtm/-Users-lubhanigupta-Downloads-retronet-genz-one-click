@@ -1,0 +1,8 @@
+body { font-family: 'Comic Sans MS', cursive, sans-serif; background: #f0f0ff; color: #222; }
+header { background: linear-gradient(90deg, #ff99cc, #66ccff); padding: 1rem; text-align: center; }
+button { cursor: pointer; }
+.post { border: 2px solid #ff66cc; padding: 1rem; margin: 1rem 0; border-radius: 12px; background: #fff0ff; }
+.moodboard { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.moodboard img { width: 100px; height: 100px; object-fit: cover; border-radius: 8px; }
+.theme-dark { background: #222; color: #eee; }
+.theme-dark header { background: linear-gradient(90deg, #660066, #006666); }
